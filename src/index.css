@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face{
+    font-family: chotu;
+    src: url(./assets/font.woff2);
+}
+
+@font-face{
+    font-family: chotu3;
+    src: url(./assets/font2.woff);
+}
+
+@font-face{
+    font-family: chotu2;
+    src: url(./assets/font3.woff2);
+}
+
+@font-face{
+    font-family: chotu4;
+    src: url(./assets/eicons.woff2);
+}
+
+@font-face{
+    font-family: chotu5;
+    src: url(./assets/font4.woff2);
+}
+
+/*chotu 1 and chotu 5, 8, 9 are selected */
+
+@font-face{
+    font-family: chotu6;
+    src: url(./assets/font5.woff2);
+}
+
+@font-face{
+    font-family: chotu7;
+    src: url(./assets/font6.woff2);
+}
+
+@font-face{
+    font-family: chotu8;
+    src: url(./assets/font7.woff2);
+}
+
+@font-face{
+    font-family: chotu9;
+    src: url(./assets/font8.woff2);
+}
+
+/*chotu 1 and chotu 5, 8, 9 are selected */
